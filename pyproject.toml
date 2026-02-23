@@ -1,0 +1,19 @@
+[project]
+name = "house-prices"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "ipykernel>=7.2.0",
+    "kaggle>=2.0.0",
+    "matplotlib>=3.10.8",
+    "numpy>=2.4.2",
+    "pandas>=3.0.0",
+    "pandas-stubs>=3.0.0.260204",
+    "scikit-learn>=1.8.0",
+    "scikit-learn-stubs>=0.0.3",
+    "seaborn>=0.13.2",
+    "statsmodels>=0.14.6",
+    "xgboost>=3.2.0",
+]
